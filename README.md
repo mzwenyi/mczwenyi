@@ -1,0 +1,2 @@
+# mczwenyi
+https://github.blog/changelog/2026-03-23-gemini-3-1-pro-is-now-available-in-jetbrains-ides-xcode-and-eclipse/
